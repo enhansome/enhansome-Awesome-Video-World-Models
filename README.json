@@ -48,7 +48,7 @@
             "open_issues": 42,
             "owner": "Robbyant",
             "repo": "lingbot-world",
-            "stars": 4596,
+            "stars": 4598,
             "topics": [
               "aigc",
               "image-to-video",
@@ -290,7 +290,7 @@
                             "open_issues": 1,
                             "owner": "jayelm",
                             "repo": "gisting",
-                            "stars": 325,
+                            "stars": 326,
                             "topics": []
                           },
                           "first_seen": "2026-08-29T00:37:57.597Z"
@@ -308,10 +308,10 @@
                             "language": "Python",
                             "license": "MIT",
                             "last_commit": "2026-10-27T09:50:16Z",
-                            "open_issues": 943,
+                            "open_issues": 946,
                             "owner": "FlagOpen",
                             "repo": "FlagEmbedding",
-                            "stars": 12366,
+                            "stars": 12369,
                             "topics": [
                               "embeddings",
                               "information-retrieval",
@@ -339,7 +339,7 @@
                             "open_issues": 44,
                             "owner": "parthsarthi03",
                             "repo": "raptor",
-                            "stars": 1791,
+                            "stars": 1790,
                             "topics": [
                               "agents",
                               "clustering",
@@ -396,7 +396,7 @@
                             "open_issues": 499,
                             "owner": "lllyasviel",
                             "repo": "FramePack",
-                            "stars": 17406,
+                            "stars": 17407,
                             "topics": []
                           },
                           "first_seen": "2026-08-29T00:37:57.597Z"
@@ -578,7 +578,7 @@
                             "open_issues": 1,
                             "owner": "naver-ai",
                             "repo": "seoul-world-model",
-                            "stars": 763,
+                            "stars": 765,
                             "topics": []
                           },
                           "first_seen": "2026-08-29T00:37:57.597Z"
@@ -599,7 +599,7 @@
                             "open_issues": 5,
                             "owner": "AMAP-ML",
                             "repo": "DreamX-World",
-                            "stars": 789,
+                            "stars": 790,
                             "topics": []
                           },
                           "first_seen": "2026-08-29T00:37:57.597Z"
@@ -980,7 +980,7 @@
                             "open_issues": 138,
                             "owner": "NVlabs",
                             "repo": "Sana",
-                            "stars": 9916,
+                            "stars": 9919,
                             "topics": [
                               "diffusion",
                               "dit",
@@ -1242,7 +1242,7 @@
                             "open_issues": 14,
                             "owner": "alibaba-damo-academy",
                             "repo": "Uni3C",
-                            "stars": 577,
+                            "stars": 582,
                             "topics": []
                           },
                           "first_seen": "2026-08-29T00:37:57.597Z"
@@ -1263,7 +1263,7 @@
                             "open_issues": 30,
                             "owner": "Tencent-Hunyuan",
                             "repo": "HunyuanWorld-Voyager",
-                            "stars": 1612,
+                            "stars": 1613,
                             "topics": [
                               "3d",
                               "3d-generation",
@@ -1496,7 +1496,7 @@
                     "open_issues": 46,
                     "owner": "tianweiy",
                     "repo": "CausVid",
-                    "stars": 1454,
+                    "stars": 1455,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:37:57.597Z"
@@ -1585,7 +1585,7 @@
                     "open_issues": 49,
                     "owner": "SandAI-org",
                     "repo": "MAGI-1",
-                    "stars": 3833,
+                    "stars": 3835,
                     "topics": [
                       "autoregressive",
                       "diffusion-models",
@@ -1673,7 +1673,7 @@
                     "open_issues": 1,
                     "owner": "NVlabs",
                     "repo": "LongLive",
-                    "stars": 2940,
+                    "stars": 2942,
                     "topics": [
                       "agent",
                       "infra",
@@ -2332,10 +2332,10 @@
                     "language": "Jupyter Notebook",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T16:02:30Z",
-                    "open_issues": 2024,
+                    "open_issues": 2025,
                     "owner": "google-research",
                     "repo": "google-research",
-                    "stars": 39575,
+                    "stars": 39592,
                     "topics": [
                       "ai",
                       "machine-learning",
@@ -2360,7 +2360,7 @@
                     "open_issues": 75,
                     "owner": "Vchitect",
                     "repo": "VBench",
-                    "stars": 1860,
+                    "stars": 1861,
                     "topics": [
                       "aigc",
                       "benchmark",
@@ -2411,7 +2411,7 @@
                     "open_issues": 75,
                     "owner": "Vchitect",
                     "repo": "VBench",
-                    "stars": 1860,
+                    "stars": 1861,
                     "topics": [
                       "aigc",
                       "benchmark",
@@ -2513,7 +2513,7 @@
                         "open_issues": 75,
                         "owner": "Vchitect",
                         "repo": "VBench",
-                        "stars": 1860,
+                        "stars": 1861,
                         "topics": [
                           "aigc",
                           "benchmark",
@@ -2812,7 +2812,7 @@
                         "open_issues": 1,
                         "owner": "AMAP-ML",
                         "repo": "Omni-WorldBench",
-                        "stars": 108,
+                        "stars": 109,
                         "topics": []
                       },
                       "first_seen": "2026-08-29T00:37:57.597Z"
@@ -2829,8 +2829,8 @@
                         "id": 1246588489,
                         "language": "Python",
                         "license": "MIT",
-                        "last_commit": "2026-11-05T11:16:32Z",
-                        "open_issues": 2,
+                        "last_commit": "2026-11-29T04:43:26Z",
+                        "open_issues": 0,
                         "owner": "meituan-longcat",
                         "repo": "WBench",
                         "stars": 267,
@@ -2938,7 +2938,7 @@
                         "open_issues": 13,
                         "owner": "ByteDance-Seed",
                         "repo": "VideoWorld",
-                        "stars": 809,
+                        "stars": 810,
                         "topics": [
                           "research"
                         ]
@@ -2965,7 +2965,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:33:12.807Z",
+    "last_updated": "2026-11-29T22:49:01.754Z",
     "original_repository_info": {
       "archived": false,
       "description": "A Mechanistic View on Video Generation as World Models: State and Dynamics",
